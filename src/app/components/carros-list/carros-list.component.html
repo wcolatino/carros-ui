@@ -1,5 +1,16 @@
-<p>carros-list works!</p>
-
-<p>carros-list works!</p>
-<p>carros-list works!</p>
-<p>carros-list works!</p>
+<table class="tabela">
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Marca</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (carro of carros; track $index) {
+        <tr>
+            <td>{{ carro.nome }}</td>
+            <td>{{ carro.marca }}</td>
+        </tr>
+        }
+    </tbody>
+</table>
